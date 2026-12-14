@@ -1,14 +1,13 @@
 # eramritpoudel.com.np
 
-Personal site of Amrit Poudel. Static HTML and CSS, one small script, served by GitHub Pages from `main` at `/`. DNS is on Cloudflare (DNS only, not proxied).
+Personal site of Amrit Poudel. Static HTML and CSS, no JavaScript, served by GitHub Pages from `main` at `/`. DNS is on Cloudflare (DNS only, not proxied).
 
 ## Layout
 
 | Path | What it is |
 |---|---|
-| `index.html` | The page. Laid out like a man page: NAME, SYNOPSIS, SERVICES, METHOD, HANDOVER, SUPPORT, SELECTED WORK, SECURITY, CREDENTIALS, CONTACT. |
-| `css/site.css` | All styling. Dark by default, light via `prefers-color-scheme`, print styles. |
-| `js/site.js` | Progressive enhancement only: local clock, section highlight, keyboard keys (`1`–`8`, `j`/`k`, `g`, `?`). The page works without it. |
+| `index.html` | The page: hero, services, method, handover, support, selected work, credentials, contact. |
+| `css/site.css` | All styling. Light and dark via `prefers-color-scheme`, responsive at 980px and 720px, print styles. |
 | `fonts/` | Archivo and JetBrains Mono, self-hosted, SIL OFL 1.1 (licences included). |
 | `.well-known/security.txt` | RFC 9116 security contact. |
 | `404.html` | Served by GitHub Pages for missing paths. |
@@ -17,12 +16,12 @@ Personal site of Amrit Poudel. Static HTML and CSS, one small script, served by 
 
 ## Security model
 
-- No third-party requests. Fonts, script and styles all come from this origin.
+- No third-party requests and no JavaScript. Fonts and styles come from this origin.
 - No cookies, no storage, no analytics.
 - Content-Security-Policy is set with a `<meta>` tag, because GitHub Pages does not allow custom response headers:
-  `default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests`
+  `default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests`
 - Known limits of a meta CSP: `frame-ancestors`, `report-uri` and `sandbox` are ignored in `<meta>`. Clickjacking protection and other headers would need a proxy in front (for example Cloudflare proxied mode with Transform Rules) and are not set today.
-- No inline scripts or `style=` attributes, so the policy needs no `unsafe-inline`.
+- No scripts at all, and no `style=` attributes, so the policy needs no `unsafe-inline`.
 - `Referrer-Policy: no-referrer` via `<meta>`.
 
 ## Deploy

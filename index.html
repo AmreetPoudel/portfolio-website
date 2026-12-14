@@ -3,252 +3,254 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="no-referrer">
-  <title>Amrit Poudel · Network, systems and database engineer</title>
-  <meta name="description" content="Amrit Poudel designs, operates and hands over Linux, network and PostgreSQL infrastructure, with documentation and support. RHCSA, RHCE, AWS SAA. Lalitpur, Nepal.">
-  <meta name="color-scheme" content="dark light">
+  <title>Amrit Poudel | Network, Systems and Database Engineer</title>
+  <meta name="description" content="Amrit Poudel designs, operates and hands over Linux, network and PostgreSQL infrastructure, with documentation and support.">
+  <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://eramritpoudel.com.np/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/site.css">
-  <script src="/js/site.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
 
-  <header class="manhead" aria-label="Page header">
-    <span>AMRIT(1)</span>
-    <span class="manhead-mid">Infrastructure Engineer's Manual</span>
-    <span>AMRIT(1)</span>
-  </header>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">AP</span>Amrit Poudel</a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#method">Method</a></li>
+        <li><a href="#handover">Handover</a></li>
+        <li><a href="#support">Support</a></li>
+        <li><a href="#work">Work</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-sm" href="#contact">Contact</a>
+  </div>
+</header>
 
-  <nav class="toc" aria-label="Sections">
-    <ol>
-      <li><a href="#services"><kbd>1</kbd> Services</a></li>
-      <li><a href="#method"><kbd>2</kbd> Method</a></li>
-      <li><a href="#handover"><kbd>3</kbd> Handover</a></li>
-      <li><a href="#support"><kbd>4</kbd> Support</a></li>
-      <li><a href="#work"><kbd>5</kbd> Work</a></li>
-      <li><a href="#security"><kbd>6</kbd> Security</a></li>
-      <li><a href="#credentials"><kbd>7</kbd> Credentials</a></li>
-      <li><a href="#contact"><kbd>8</kbd> Contact</a></li>
-    </ol>
-  </nav>
+<main id="main">
 
-  <main id="main">
-
-    <section class="hero" aria-labelledby="name">
-      <p class="label">NAME</p>
-      <h1 id="name" class="display">Amrit<br>Poudel</h1>
-      <p class="hero-role"><span class="mono">amrit</span> - network, systems and database engineer</p>
-
-      <p class="lede">Production systems that run without surprises.</p>
-      <p class="lede-sub">I design, operate and hand over Linux, network and PostgreSQL infrastructure for businesses that cannot afford unplanned downtime. Every engagement ends with documentation your team can run without me, and with support when you need it.</p>
-
-      <div class="synopsis" aria-label="Synopsis">
-        <p class="label">SYNOPSIS</p>
-        <pre><code><span class="cmd">amrit</span> [<a href="#svc-postgres">--postgres</a>] [<a href="#svc-network">--network</a>] [<a href="#svc-linux">--linux</a>] [<a href="#svc-harden">--harden</a>]
-      [<a href="#svc-observe">--observe</a>] [<a href="#svc-cloud">--cloud</a>] [<a href="#svc-cost">--cost</a>] <span class="req">--handover=docs</span></code></pre>
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="role"><span class="dot" aria-hidden="true"></span>Network, Systems and Database Engineer</p>
+      <h1>Production systems that run without surprises.</h1>
+      <p class="intro">I design, operate and hand over Linux, network and PostgreSQL infrastructure for businesses that cannot afford unplanned downtime. Every engagement ends with documentation your team can run without me, and with support when you need it.</p>
+      <div class="cta">
+        <a class="btn" href="mailto:aamreet12345@gmail.com?subject=Infrastructure%20work">Email Amrit</a>
+        <a class="btn btn-ghost" href="#work">See selected work</a>
       </div>
+      <ul class="badges" aria-label="Credentials">
+        <li>RHCSA</li><li>RHCE</li><li>AWS SAA</li><li>Nepal Engineering Council</li>
+      </ul>
+    </div>
 
-      <dl class="facts">
-        <div><dt>Current role</dt><dd>Network, System and Database Engineer, Myra ERP</dd></div>
-        <div><dt>Responsible for</dt><dd>Virtualization, network edge, site-to-site VPNs, PostgreSQL</dd></div>
-        <div><dt>Based in</dt><dd>Lalitpur, Nepal <span class="muted">(<span id="clock">UTC+05:45</span>)</span></dd></div>
-        <div><dt>Certified</dt><dd>RHCSA · RHCE · AWS SAA</dd></div>
-      </dl>
-    </section>
+    <figure class="term">
+      <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>amrit@lalitpur: ~</span></div>
+<pre aria-label="Services as a command line"><code><span class="c-p">$</span> amrit <span class="c-f">--postgres</span> <span class="c-f">--network</span>
+        <span class="c-f">--linux</span> <span class="c-f">--harden</span>
+        <span class="c-f">--observe</span> <span class="c-f">--cloud</span>
+        <span class="c-f">--cost</span>
+        <span class="c-h">--handover=docs</span>
 
-    <section class="numbers" aria-label="In numbers">
-      <div><b>500+</b><span>clients migrated from TiDB to PostgreSQL</span></div>
-      <div><b>100+</b><span>virtual machines in production</span></div>
-      <div><b>3</b><span>PostgreSQL environments, sole owner</span></div>
-      <div><b>3 yrs</b><span>production infrastructure</span></div>
-    </section>
+<span class="c-m">assess</span>    <span class="c-ok">done</span>
+<span class="c-m">plan</span>      <span class="c-ok">done</span>
+<span class="c-m">change</span>    <span class="c-ok">done</span>
+<span class="c-m">verify</span>    <span class="c-ok">done</span>
+<span class="c-m">hand over</span> <span class="c-ok">done</span>  README  RUNBOOK  ROLLBACK</code></pre>
+    </figure>
+  </div>
 
-    <section id="services" class="sec" aria-labelledby="h-services">
-      <h2 id="h-services" class="label">1 &nbsp;SERVICES</h2>
-      <div class="body">
-        <dl class="opts">
-          <div id="svc-postgres"><dt>--postgres</dt><dd><b>PostgreSQL operations</b> <span class="scope">production</span><br>Operating PostgreSQL in production, including asynchronous replication across data centers, environment parity between production, UAT and development, and migrations from other database platforms.</dd></div>
-          <div id="svc-network"><dt>--network</dt><dd><b>Network and edge</b> <span class="scope">production</span><br>IPsec site-to-site VPN design and troubleshooting, load balancing, TLS termination, timeout tuning and web application firewall policy. Diagnosis of tunnel instability, packet fragmentation and throughput limits.</dd></div>
-          <div id="svc-linux"><dt>--linux</dt><dd><b>Linux and virtualization</b> <span class="scope">production</span><br>RHEL and Ubuntu server builds, Docker hosts and Nutanix virtualization. Configuration is defined in Ansible, so every host is built the same way.</dd></div>
-          <div id="svc-harden"><dt>--harden</dt><dd><b>Security hardening</b> <span class="scope">production</span><br>Baseline hardening applied as code, with repeatable playbooks and documented exceptions.</dd></div>
-          <div id="svc-observe"><dt>--observe</dt><dd><b>Monitoring and observability</b> <span class="scope">production</span><br>Metrics, logs and alerting with Prometheus, Grafana and Loki, configured so faults appear on a dashboard before users report them.</dd></div>
-          <div id="svc-cloud"><dt>--cloud</dt><dd><b>Cloud and delivery</b> <span class="scope lab">personal projects</span><br>AWS infrastructure with Terraform, container deployment to ECS Fargate and EKS, and CI/CD pipelines. Built and tested in personal projects. Available for client work after scoping.</dd></div>
-          <div id="svc-cost"><dt>--cost</dt><dd><b>Platform cost reduction</b> <span class="scope">production</span><br>Replacing over-built platforms with simpler ones where the complexity does not justify its running cost.</dd></div>
-        </dl>
-      </div>
-    </section>
+  <div class="wrap">
+    <ul class="stats" aria-label="Key figures">
+      <li><strong>500+</strong><span>clients migrated from TiDB to PostgreSQL</span></li>
+      <li><strong>100+</strong><span>virtual machines in production</span></li>
+      <li><strong>3</strong><span>PostgreSQL environments, sole owner</span></li>
+      <li><strong>3 yrs</strong><span>production infrastructure</span></li>
+    </ul>
+    <p class="current"><strong>Current role:</strong> Network, System and Database Engineer, Myra ERP. Responsible for virtualization, network edge, site-to-site VPNs and PostgreSQL.</p>
+  </div>
+</div>
 
-    <section id="method" class="sec" aria-labelledby="h-method">
-      <h2 id="h-method" class="label">2 &nbsp;METHOD</h2>
-      <div class="body">
-        <ol class="steps">
-          <li><span class="mono">assess</span><p>Read-only access first. I document the current state before proposing any change.</p></li>
-          <li><span class="mono">plan</span><p>A written change plan with rollback and verification checks, agreed with you before work starts.</p></li>
-          <li><span class="mono">change</span><p>Carried out in a maintenance window you approve. Every step is recorded.</p></li>
-          <li><span class="mono">verify</span><p>The agreed checks are run after the change and the results written down.</p></li>
-          <li><span class="mono">hand over</span><p>Documentation delivered, my access removed, and you confirm the removal.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="handover" class="sec" aria-labelledby="h-handover">
-      <h2 id="h-handover" class="label">3 &nbsp;HANDOVER</h2>
-      <div class="body">
-        <p class="intro">Every engagement is delivered as a documented package.</p>
-        <table class="pkg">
-          <thead><tr><th scope="col">File</th><th scope="col">Contents</th></tr></thead>
-          <tbody>
-            <tr><td>README.md</td><td>What was built, and why</td></tr>
-            <tr><td>ARCHITECTURE.md</td><td>How the components connect</td></tr>
-            <tr><td>RUNBOOK.md</td><td>Standard operating procedures: start, stop, restart, recovery and recurring tasks</td></tr>
-            <tr><td>ROLLBACK.md</td><td>How to reverse each change</td></tr>
-            <tr><td>CHECKS.md</td><td>How to confirm the system is healthy</td></tr>
-            <tr><td>CHANGELOG.md</td><td>Every change, dated</td></tr>
-          </tbody>
-        </table>
-        <p class="note">Recurring tasks, such as backup verification, certificate renewal and replication lag checks, each get a step-by-step SOP.</p>
-      </div>
-    </section>
-
-    <section id="support" class="sec" aria-labelledby="h-support">
-      <h2 id="h-support" class="label">4 &nbsp;SUPPORT</h2>
-      <div class="body">
-        <dl class="opts">
-          <div><dt>warranty</dt><dd><b>30 days</b> of no-cost correction for defects in delivered work.</dd></div>
-          <div><dt>retainer</dt><dd><b>3 to 5 hours per month</b> for named systems, with a response target of 8 to 16 business hours.</dd></div>
-          <div><dt>incident</dt><dd><b>Incident response</b> outside a retainer, on contract, with a written summary after each incident.</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section id="work" class="sec" aria-labelledby="h-work">
-      <h2 id="h-work" class="label">5 &nbsp;SELECTED WORK</h2>
-      <div class="body">
-        <p class="intro">Marked <span class="scope">production</span> for work at Myra ERP and <span class="scope lab">lab</span> for personal projects. Client and employer identifiers are withheld.</p>
-        <ol class="cases">
-          <li class="case">
-            <p class="case-id">CASE-01 <span class="scope">production</span></p>
-            <h3>Database migration</h3>
-            <p>Planned and executed the migration of data for more than 500 clients from TiDB to PostgreSQL.</p>
-          </li>
-          <li class="case">
-            <p class="case-id">CASE-02 <span class="scope">production</span></p>
-            <h3>Platform cost reduction</h3>
-            <p>Moved production workloads from Kubernetes and a distributed database to Docker hosts to reduce running cost.</p>
-          </li>
-          <li class="case">
-            <p class="case-id">CASE-03 <span class="scope">production</span></p>
-            <h3>Database continuity</h3>
-            <p>Sole owner of PostgreSQL in production, UAT and development, including asynchronous replication between data centers.</p>
-          </li>
-          <li class="case">
-            <p class="case-id">CASE-04 <span class="scope">production</span></p>
-            <h3>VPN stability</h3>
-            <p>Resolved IPsec site-to-site tunnel failures at Phase 2 rekey and MTU/MSS fragmentation, and located a throughput cap with UDP ramp tests.</p>
-          </li>
-          <li class="case">
-            <p class="case-id">CASE-05 <span class="scope">production</span></p>
-            <h3>Edge services</h3>
-            <p>Load balancing, web application firewall and TLS termination, with timeout tuning.</p>
-          </li>
-          <li class="case">
-            <p class="case-id">CASE-06 <span class="scope">production</span></p>
-            <h3>Observability</h3>
-            <p>Built the metrics, logging and alerting stack from scratch. A system that is not monitored is not under control.</p>
-          </li>
-          <li class="case">
-            <p class="case-id">CASE-07 <span class="scope">production</span></p>
-            <h3>Hardening as code</h3>
-            <p>Applied one Ansible baseline to all Ubuntu servers, so every host has the same configuration.</p>
-          </li>
-        </ol>
-
-        <p class="label sublabel">LAB PROJECTS</p>
-        <ul class="repos">
-          <li><a href="https://github.com/AmreetPoudel/TaskForge"><span class="repo">TaskForge</span><span class="desc">Terraform deployment of an application to ECS Fargate, then EKS, with failure and cost testing.</span><span class="go" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/AmreetPoudel/order-platform"><span class="repo">order-platform</span><span class="desc">Application on AWS with CI security scanning and commit-tagged images.</span><span class="go" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/AmreetPoudel/k8s"><span class="repo">k8s</span><span class="desc">RKE2 cluster build with node-drain and control-plane failure tests.</span><span class="go" aria-hidden="true">↗</span></a></li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="security" class="sec" aria-labelledby="h-security">
-      <h2 id="h-security" class="label">6 &nbsp;SECURITY</h2>
-      <div class="body two">
-        <div>
-          <h3 class="sub">Your systems</h3>
-          <ul class="checks">
-            <li>Read-only access first.</li>
-            <li>No change without a written rollback.</li>
-            <li>Every step recorded.</li>
-            <li>Access removed at handover, confirmed by you.</li>
-          </ul>
-        </div>
-        <div>
-          <h3 class="sub">This site</h3>
-          <ul class="checks">
-            <li>No cookies, no analytics, no trackers.</li>
-            <li>Zero third-party requests. Fonts self-hosted.</li>
-            <li>Strict Content-Security-Policy. HTTPS only.</li>
-            <li>Public <a href="https://github.com/AmreetPoudel/portfolio-website">source</a> and <a href="/.well-known/security.txt">security.txt</a>.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="credentials" class="sec" aria-labelledby="h-credentials">
-      <h2 id="h-credentials" class="label">7 &nbsp;CREDENTIALS</h2>
-      <div class="body">
-        <ul class="log">
-          <li><span class="mono">RHCSA</span><p>Red Hat Certified System Administrator</p></li>
-          <li><span class="mono">RHCE</span><p>Red Hat Certified Engineer</p></li>
-          <li><span class="mono">AWS SAA</span><p>AWS Certified Solutions Architect, Associate</p></li>
-          <li><span class="mono">NEC</span><p>Registered Engineer, Nepal Engineering Council</p></li>
-          <li><span class="mono">BE</span><p>Computer Engineering, Tribhuvan University, IOE Purwanchal Campus (2018 to 2023)</p></li>
-          <li><span class="mono">2023</span><p>Myra ERP: intern from June, full-time from September</p></li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="contact" class="sec contact" aria-labelledby="h-contact">
-      <h2 id="h-contact" class="label">8 &nbsp;CONTACT</h2>
-      <div class="body">
-        <p class="display-sm">Tell me what runs, what is failing, and what you need delivered.</p>
-        <p class="mail"><a href="mailto:aamreet12345@gmail.com?subject=Infrastructure%20work">aamreet12345@gmail.com</a></p>
-        <p class="intro">I will send questions before I quote anything. Typical response time: 1 to 2 business days.</p>
-        <ul class="links">
-          <li><a href="https://www.linkedin.com/in/amreetpoudel">LinkedIn</a></li>
-          <li><a href="https://github.com/AmreetPoudel">GitHub</a></li>
-          <li><a href="/.well-known/security.txt">security.txt</a></li>
-        </ul>
-        <p class="intro">Security issues: report them to the address in security.txt.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="manfoot">
-    <span>Lalitpur, Nepal</span>
-    <span>December 2026</span>
-    <span>AMRIT(1)</span>
-  </footer>
-
-  <div class="keys" id="keys" hidden>
-    <div class="keys-box" role="dialog" aria-modal="true" aria-labelledby="keys-title">
-      <p id="keys-title" class="label">KEYS</p>
-      <dl>
-        <div><dt><kbd>1</kbd>–<kbd>8</kbd></dt><dd>jump to a section</dd></div>
-        <div><dt><kbd>j</kbd> <kbd>k</kbd></dt><dd>next / previous section</dd></div>
-        <div><dt><kbd>g</kbd></dt><dd>top</dd></div>
-        <div><dt><kbd>?</kbd></dt><dd>this help</dd></div>
-        <div><dt><kbd>Esc</kbd></dt><dd>close</dd></div>
-      </dl>
+<section id="services">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="num">01 / Services</p>
+      <h2>What I can take on for your business.</h2>
+    </header>
+    <div class="grid">
+      <article class="card">
+        <div class="card-head"><code>--postgres</code><span class="tag">Production</span></div>
+        <h3>PostgreSQL operations</h3>
+        <p>Operating PostgreSQL in production, including asynchronous replication across data centers, environment parity between production, UAT and development, and migrations from other database platforms.</p>
+      </article>
+      <article class="card">
+        <div class="card-head"><code>--network</code><span class="tag">Production</span></div>
+        <h3>Network and edge</h3>
+        <p>IPsec site-to-site VPN design and troubleshooting, load balancing, TLS termination, timeout tuning and web application firewall policy. Diagnosis of tunnel instability, packet fragmentation and throughput limits.</p>
+      </article>
+      <article class="card">
+        <div class="card-head"><code>--linux</code><span class="tag">Production</span></div>
+        <h3>Linux and virtualization</h3>
+        <p>RHEL and Ubuntu server builds, Docker hosts and Nutanix virtualization. Configuration is defined in Ansible, so every host is built the same way.</p>
+      </article>
+      <article class="card">
+        <div class="card-head"><code>--harden</code><span class="tag">Production</span></div>
+        <h3>Security hardening</h3>
+        <p>Baseline hardening applied as code, with repeatable playbooks and documented exceptions.</p>
+      </article>
+      <article class="card">
+        <div class="card-head"><code>--observe</code><span class="tag">Production</span></div>
+        <h3>Monitoring and observability</h3>
+        <p>Metrics, logs and alerting with Prometheus, Grafana and Loki, configured so faults appear on a dashboard before users report them.</p>
+      </article>
+      <article class="card">
+        <div class="card-head"><code>--cost</code><span class="tag">Production</span></div>
+        <h3>Platform cost reduction</h3>
+        <p>Replacing over-built platforms with simpler ones where the complexity does not justify its running cost.</p>
+      </article>
+      <article class="card card-wide">
+        <div class="card-head"><code>--cloud</code><span class="tag tag-lab">Personal projects</span></div>
+        <h3>Cloud and delivery</h3>
+        <p>AWS infrastructure with Terraform, container deployment to ECS Fargate and EKS, and CI/CD pipelines. Built and tested in personal projects. Available for client work after scoping.</p>
+      </article>
     </div>
   </div>
-  <p class="hint mono" aria-hidden="true">press <kbd>?</kbd> for keys</p>
+</section>
+
+<section id="method" class="alt">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="num">02 / Method</p>
+      <h2>Five steps, each one written down before it happens.</h2>
+    </header>
+    <ol class="steps">
+      <li><h3>Assess</h3><p>Read-only access first. I document the current state before proposing any change.</p></li>
+      <li><h3>Plan</h3><p>A written change plan with rollback and verification checks, agreed with you before work starts.</p></li>
+      <li><h3>Change</h3><p>Carried out in a maintenance window you approve. Every step is recorded.</p></li>
+      <li><h3>Verify</h3><p>The agreed checks are run after the change and the results written down.</p></li>
+      <li><h3>Hand over</h3><p>Documentation delivered, my access removed, and you confirm the removal.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="handover">
+  <div class="wrap split">
+    <header class="sec-head">
+      <p class="num">03 / Handover</p>
+      <h2>Every engagement is delivered as a documented package.</h2>
+      <p class="note">Recurring tasks, such as backup verification, certificate renewal and replication lag checks, each get a step-by-step SOP.</p>
+    </header>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">File</th><th scope="col">Contents</th></tr></thead>
+        <tbody>
+          <tr><td>README.md</td><td>What was built, and why</td></tr>
+          <tr><td>ARCHITECTURE.md</td><td>How the components connect</td></tr>
+          <tr><td>RUNBOOK.md</td><td>Standard operating procedures: start, stop, restart, recovery and recurring tasks</td></tr>
+          <tr><td>ROLLBACK.md</td><td>How to reverse each change</td></tr>
+          <tr><td>CHECKS.md</td><td>How to confirm the system is healthy</td></tr>
+          <tr><td>CHANGELOG.md</td><td>Every change, dated</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="support" class="alt">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="num">04 / Support</p>
+      <h2>Support after handover, in three forms.</h2>
+    </header>
+    <div class="support">
+      <article class="card">
+        <p class="kicker">Warranty</p>
+        <p class="value">30 days</p>
+        <p>No-cost correction for defects in delivered work.</p>
+      </article>
+      <article class="card">
+        <p class="kicker">Retainer</p>
+        <p class="value">3 to 5 h<small> / month</small></p>
+        <p>For named systems, with a response target of 8 to 16 business hours.</p>
+      </article>
+      <article class="card">
+        <p class="kicker">Incident</p>
+        <p class="value">On contract</p>
+        <p>Incident response outside a retainer, with a written summary after each incident.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="num">05 / Selected work</p>
+      <h2>Production case files and personal lab projects.</h2>
+      <p class="note">Work performed at Myra ERP is marked production. Client and employer identifiers are withheld.</p>
+    </header>
+
+    <div class="cases">
+      <article class="case"><p class="id">CASE-01 <span class="tag">Production</span></p><h3>Database migration</h3><p>Planned and executed the migration of data for more than 500 clients from TiDB to PostgreSQL.</p></article>
+      <article class="case"><p class="id">CASE-02 <span class="tag">Production</span></p><h3>Platform cost reduction</h3><p>Moved production workloads from Kubernetes and a distributed database to Docker hosts to reduce running cost.</p></article>
+      <article class="case"><p class="id">CASE-03 <span class="tag">Production</span></p><h3>Database continuity</h3><p>Sole owner of PostgreSQL in production, UAT and development, including asynchronous replication between data centers.</p></article>
+      <article class="case"><p class="id">CASE-04 <span class="tag">Production</span></p><h3>VPN stability</h3><p>Resolved IPsec site-to-site tunnel failures at Phase 2 rekey and MTU/MSS fragmentation, and located a throughput cap with UDP ramp tests.</p></article>
+      <article class="case"><p class="id">CASE-05 <span class="tag">Production</span></p><h3>Edge services</h3><p>Load balancing, web application firewall and TLS termination, with timeout tuning.</p></article>
+      <article class="case"><p class="id">CASE-06 <span class="tag">Production</span></p><h3>Observability</h3><p>Built the metrics, logging and alerting stack from scratch. A system that is not monitored is not under control.</p></article>
+      <article class="case"><p class="id">CASE-07 <span class="tag">Production</span></p><h3>Hardening as code</h3><p>Applied one Ansible baseline to all Ubuntu servers, so every host has the same configuration.</p></article>
+    </div>
+
+    <h3 class="sub">Lab projects</h3>
+    <div class="lab-list">
+      <a href="https://github.com/AmreetPoudel/TaskForge"><span class="tag tag-lab">Lab</span><strong>TaskForge <span class="arrow" aria-hidden="true">↗</span></strong><span>Terraform deployment of an application to ECS Fargate, then EKS, with failure and cost testing.</span></a>
+      <a href="https://github.com/AmreetPoudel/order-platform"><span class="tag tag-lab">Lab</span><strong>order-platform <span class="arrow" aria-hidden="true">↗</span></strong><span>Application on AWS with CI security scanning and commit-tagged images.</span></a>
+      <a href="https://github.com/AmreetPoudel/k8s"><span class="tag tag-lab">Lab</span><strong>k8s <span class="arrow" aria-hidden="true">↗</span></strong><span>RKE2 cluster build with node-drain and control-plane failure tests.</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="credentials" class="alt">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="num">06 / Credentials</p>
+      <h2>Certifications and education.</h2>
+    </header>
+    <div class="creds">
+      <div class="cred"><strong>RHCSA</strong><span>Red Hat Certified System Administrator</span></div>
+      <div class="cred"><strong>RHCE</strong><span>Red Hat Certified Engineer</span></div>
+      <div class="cred"><strong>AWS SAA</strong><span>AWS Certified Solutions Architect, Associate</span></div>
+      <div class="cred"><strong>NEC</strong><span>Registered Engineer, Nepal Engineering Council</span></div>
+      <div class="cred"><strong>BE</strong><span>Computer Engineering, Tribhuvan University, IOE Purwanchal Campus (2018 to 2023)</span></div>
+      <div class="cred"><strong>2023</strong><span>Myra ERP: intern from June, full-time from September</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="num">07 / Contact</p>
+    <h2>Tell me what runs, what is failing, and what you need delivered.</h2>
+    <p class="contact-big"><a href="mailto:aamreet12345@gmail.com?subject=Infrastructure%20work">aamreet12345@gmail.com</a></p>
+    <p class="contact-note">I will send questions before I quote anything. Typical response time: 1 to 2 business days.</p>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/amreetpoudel">LinkedIn <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/AmreetPoudel">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Amrit Poudel · Lalitpur, Nepal</span>
+    <span>December 2026</span>
+  </div>
+</footer>
 </body>
 </html>
