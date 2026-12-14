@@ -1,0 +1,5 @@
+# Security contact for eramritpoudel.com.np (RFC 9116)
+Contact: mailto:aamreet12345@gmail.com
+Expires: 2027-12-14T00:00:00.000Z
+Preferred-Languages: en, ne
+Canonical: https://eramritpoudel.com.np/.well-known/security.txt
