@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="no-referrer">
-  <title>Amrit Poudel · Network, system &amp; database engineer</title>
-  <meta name="description" content="Amrit Poudel, network, system and database engineer. Takes the problem, researches it, builds the solution, deploys it and hands over the SOP. RHCSA, RHCE, AWS SAA. Lalitpur, Nepal.">
+  <title>Amrit Poudel · Network, systems and database engineer</title>
+  <meta name="description" content="Amrit Poudel designs, operates and hands over Linux, network and PostgreSQL infrastructure, with documentation and support. RHCSA, RHCE, AWS SAA. Lalitpur, Nepal.">
   <meta name="color-scheme" content="dark light">
   <link rel="canonical" href="https://eramritpoudel.com.np/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -26,14 +26,14 @@
 
   <nav class="toc" aria-label="Sections">
     <ol>
-      <li><a href="#description"><kbd>1</kbd> Description</a></li>
-      <li><a href="#options"><kbd>2</kbd> Options</a></li>
-      <li><a href="#cases"><kbd>3</kbd> Case files</a></li>
-      <li><a href="#method"><kbd>4</kbd> Method</a></li>
-      <li><a href="#security"><kbd>5</kbd> Security</a></li>
-      <li><a href="#see-also"><kbd>6</kbd> See also</a></li>
-      <li><a href="#history"><kbd>7</kbd> History</a></li>
-      <li><a href="#author"><kbd>8</kbd> Contact</a></li>
+      <li><a href="#services"><kbd>1</kbd> Services</a></li>
+      <li><a href="#method"><kbd>2</kbd> Method</a></li>
+      <li><a href="#handover"><kbd>3</kbd> Handover</a></li>
+      <li><a href="#support"><kbd>4</kbd> Support</a></li>
+      <li><a href="#work"><kbd>5</kbd> Work</a></li>
+      <li><a href="#security"><kbd>6</kbd> Security</a></li>
+      <li><a href="#credentials"><kbd>7</kbd> Credentials</a></li>
+      <li><a href="#contact"><kbd>8</kbd> Contact</a></li>
     </ol>
   </nav>
 
@@ -42,182 +42,191 @@
     <section class="hero" aria-labelledby="name">
       <p class="label">NAME</p>
       <h1 id="name" class="display">Amrit<br>Poudel</h1>
-      <p class="hero-role"><span class="mono">amrit</span> - network, system &amp; database engineer</p>
+      <p class="hero-role"><span class="mono">amrit</span> - network, systems and database engineer</p>
 
-      <p class="lede">I take the problem, research it, build the solution, deploy it and hand over the SOP.</p>
+      <p class="lede">Production systems that run without surprises.</p>
+      <p class="lede-sub">I design, operate and hand over Linux, network and PostgreSQL infrastructure for businesses that cannot afford unplanned downtime. Every engagement ends with documentation your team can run without me, and with support when you need it.</p>
 
       <div class="synopsis" aria-label="Synopsis">
         <p class="label">SYNOPSIS</p>
-        <pre><code><span class="cmd">amrit</span> [<a href="#opt-postgres">--postgres</a>] [<a href="#opt-network">--network</a>] [<a href="#opt-linux">--linux</a>] [<a href="#opt-harden">--harden</a>]
-      [<a href="#opt-observe">--observe</a>] [<a href="#opt-cloud">--cloud</a>] <span class="req">--deliver=sop</span></code></pre>
+        <pre><code><span class="cmd">amrit</span> [<a href="#svc-postgres">--postgres</a>] [<a href="#svc-network">--network</a>] [<a href="#svc-linux">--linux</a>] [<a href="#svc-harden">--harden</a>]
+      [<a href="#svc-observe">--observe</a>] [<a href="#svc-cloud">--cloud</a>] [<a href="#svc-cost">--cost</a>] <span class="req">--handover=docs</span></code></pre>
       </div>
 
       <dl class="facts">
+        <div><dt>Current role</dt><dd>Network, System and Database Engineer, Myra ERP</dd></div>
+        <div><dt>Responsible for</dt><dd>Virtualization, network edge, site-to-site VPNs, PostgreSQL</dd></div>
         <div><dt>Based in</dt><dd>Lalitpur, Nepal <span class="muted">(<span id="clock">UTC+05:45</span>)</span></dd></div>
         <div><dt>Certified</dt><dd>RHCSA · RHCE · AWS SAA</dd></div>
-        <div><dt>Now</dt><dd>Network, System &amp; Database Engineer, Myra ERP</dd></div>
-        <div><dt>Contact</dt><dd><a href="mailto:aamreet12345@gmail.com?subject=Infrastructure%20work">aamreet12345@gmail.com</a></dd></div>
       </dl>
     </section>
 
     <section class="numbers" aria-label="In numbers">
-      <div><b>500+</b><span>clients migrated, TiDB to PostgreSQL</span></div>
-      <div><b>100+</b><span>VMs in production</span></div>
-      <div><b>3</b><span>database environments, sole owner</span></div>
+      <div><b>500+</b><span>clients migrated from TiDB to PostgreSQL</span></div>
+      <div><b>100+</b><span>virtual machines in production</span></div>
+      <div><b>3</b><span>PostgreSQL environments, sole owner</span></div>
       <div><b>3 yrs</b><span>production infrastructure</span></div>
     </section>
 
-    <section id="description" class="sec" aria-labelledby="h-description">
-      <h2 id="h-description" class="label">1 &nbsp;DESCRIPTION</h2>
-      <div class="body prose">
-        <p class="big">I lead the work, from problem to SOP.</p>
-        <p>Network, systems and PostgreSQL at Myra ERP since 2023. Sole owner of every database environment.</p>
-      </div>
-    </section>
-
-    <section id="options" class="sec" aria-labelledby="h-options">
-      <h2 id="h-options" class="label">2 &nbsp;OPTIONS</h2>
+    <section id="services" class="sec" aria-labelledby="h-services">
+      <h2 id="h-services" class="label">1 &nbsp;SERVICES</h2>
       <div class="body">
         <dl class="opts">
-          <div id="opt-postgres"><dt>--postgres</dt><dd>Production PostgreSQL. Replication, migration, ownership.</dd></div>
-          <div id="opt-network"><dt>--network</dt><dd>FortiGate IPsec, F5 BIG-IP, Sophos, Nginx.</dd></div>
-          <div id="opt-linux"><dt>--linux</dt><dd>RHEL, Ubuntu, Docker, Nutanix, Ansible.</dd></div>
-          <div id="opt-harden"><dt>--harden</dt><dd>Hardening as code. WAF. Scanning in CI.</dd></div>
-          <div id="opt-observe"><dt>--observe</dt><dd>Prometheus, Grafana, Loki.</dd></div>
-          <div id="opt-cloud"><dt>--cloud</dt><dd>AWS, Terraform, ECS, EKS.</dd></div>
-          <div class="req"><dt>--deliver=sop</dt><dd>Always on. <a href="#method">See METHOD.</a></dd></div>
+          <div id="svc-postgres"><dt>--postgres</dt><dd><b>PostgreSQL operations</b> <span class="scope">production</span><br>Operating PostgreSQL in production, including asynchronous replication across data centers, environment parity between production, UAT and development, and migrations from other database platforms.</dd></div>
+          <div id="svc-network"><dt>--network</dt><dd><b>Network and edge</b> <span class="scope">production</span><br>IPsec site-to-site VPN design and troubleshooting, load balancing, TLS termination, timeout tuning and web application firewall policy. Diagnosis of tunnel instability, packet fragmentation and throughput limits.</dd></div>
+          <div id="svc-linux"><dt>--linux</dt><dd><b>Linux and virtualization</b> <span class="scope">production</span><br>RHEL and Ubuntu server builds, Docker hosts and Nutanix virtualization. Configuration is defined in Ansible, so every host is built the same way.</dd></div>
+          <div id="svc-harden"><dt>--harden</dt><dd><b>Security hardening</b> <span class="scope">production</span><br>Baseline hardening applied as code, with repeatable playbooks and documented exceptions.</dd></div>
+          <div id="svc-observe"><dt>--observe</dt><dd><b>Monitoring and observability</b> <span class="scope">production</span><br>Metrics, logs and alerting with Prometheus, Grafana and Loki, configured so faults appear on a dashboard before users report them.</dd></div>
+          <div id="svc-cloud"><dt>--cloud</dt><dd><b>Cloud and delivery</b> <span class="scope lab">personal projects</span><br>AWS infrastructure with Terraform, container deployment to ECS Fargate and EKS, and CI/CD pipelines. Built and tested in personal projects. Available for client work after scoping.</dd></div>
+          <div id="svc-cost"><dt>--cost</dt><dd><b>Platform cost reduction</b> <span class="scope">production</span><br>Replacing over-built platforms with simpler ones where the complexity does not justify its running cost.</dd></div>
         </dl>
       </div>
     </section>
 
-    <section id="cases" class="sec" aria-labelledby="h-cases">
-      <h2 id="h-cases" class="label">3 &nbsp;CASE FILES</h2>
+    <section id="method" class="sec" aria-labelledby="h-method">
+      <h2 id="h-method" class="label">2 &nbsp;METHOD</h2>
       <div class="body">
-        <ol class="cases">
-          <li class="case">
-            <p class="case-id">CASE-01 <span>migration</span></p>
-            <h3>TiDB to PostgreSQL</h3>
-            <p>500+ clients. Led and delivered alone.</p>
-            <p class="tags">PostgreSQL · TiDB</p>
-          </li>
-          <li class="case">
-            <p class="case-id">CASE-02 <span>cost</span></p>
-            <h3>Kubernetes to Docker</h3>
-            <p>Production moved to Docker hosts to cut cost.</p>
-            <p class="tags">Kubernetes · Docker</p>
-          </li>
-          <li class="case">
-            <p class="case-id">CASE-03 <span>network</span></p>
-            <h3>IPsec rekey failures</h3>
-            <p>Phase 2 and MTU/MSS fixed. Throughput cap found with UDP ramp tests.</p>
-            <p class="tags">FortiGate · IPsec</p>
-          </li>
-          <li class="case">
-            <p class="case-id">CASE-04 <span>resilience</span></p>
-            <h3>Cross-DC replication</h3>
-            <p>Streaming replication between data centers. Prod, UAT, dev.</p>
-            <p class="tags">PostgreSQL · DR</p>
-          </li>
-          <li class="case">
-            <p class="case-id">CASE-05 <span>edge</span></p>
-            <h3>WAF and TLS offload</h3>
-            <p>F5 BIG-IP WAF and LTM, Sophos, Nginx tuning.</p>
-            <p class="tags">F5 · Nginx</p>
-          </li>
-          <li class="case">
-            <p class="case-id">CASE-06 <span>visibility</span></p>
-            <h3>Observability stack</h3>
-            <p>Built from scratch. Metrics, logs, alerts.</p>
-            <p class="tags">Prometheus · Grafana · Loki</p>
-          </li>
-          <li class="case">
-            <p class="case-id">CASE-07 <span>security</span></p>
-            <h3>Hardening as code</h3>
-            <p>Ansible baseline applied to every Ubuntu host.</p>
-            <p class="tags">Ansible · Ubuntu</p>
-          </li>
+        <ol class="steps">
+          <li><span class="mono">assess</span><p>Read-only access first. I document the current state before proposing any change.</p></li>
+          <li><span class="mono">plan</span><p>A written change plan with rollback and verification checks, agreed with you before work starts.</p></li>
+          <li><span class="mono">change</span><p>Carried out in a maintenance window you approve. Every step is recorded.</p></li>
+          <li><span class="mono">verify</span><p>The agreed checks are run after the change and the results written down.</p></li>
+          <li><span class="mono">hand over</span><p>Documentation delivered, my access removed, and you confirm the removal.</p></li>
         </ol>
       </div>
     </section>
 
-    <section id="method" class="sec" aria-labelledby="h-method">
-      <h2 id="h-method" class="label">4 &nbsp;METHOD</h2>
+    <section id="handover" class="sec" aria-labelledby="h-handover">
+      <h2 id="h-handover" class="label">3 &nbsp;HANDOVER</h2>
       <div class="body">
-        <ol class="steps">
-          <li><span class="mono">take</span><p>I own it end to end.</p></li>
-          <li><span class="mono">research</span><p>Root cause first.</p></li>
-          <li><span class="mono">build</span><p>Tested before production.</p></li>
-          <li><span class="mono">deploy</span><p>Rollback ready.</p></li>
-          <li><span class="mono">sop</span><p>Your team runs it without me.</p></li>
+        <p class="intro">Every engagement is delivered as a documented package.</p>
+        <table class="pkg">
+          <thead><tr><th scope="col">File</th><th scope="col">Contents</th></tr></thead>
+          <tbody>
+            <tr><td>README.md</td><td>What was built, and why</td></tr>
+            <tr><td>ARCHITECTURE.md</td><td>How the components connect</td></tr>
+            <tr><td>RUNBOOK.md</td><td>Standard operating procedures: start, stop, restart, recovery and recurring tasks</td></tr>
+            <tr><td>ROLLBACK.md</td><td>How to reverse each change</td></tr>
+            <tr><td>CHECKS.md</td><td>How to confirm the system is healthy</td></tr>
+            <tr><td>CHANGELOG.md</td><td>Every change, dated</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Recurring tasks, such as backup verification, certificate renewal and replication lag checks, each get a step-by-step SOP.</p>
+      </div>
+    </section>
+
+    <section id="support" class="sec" aria-labelledby="h-support">
+      <h2 id="h-support" class="label">4 &nbsp;SUPPORT</h2>
+      <div class="body">
+        <dl class="opts">
+          <div><dt>warranty</dt><dd><b>30 days</b> of no-cost correction for defects in delivered work.</dd></div>
+          <div><dt>retainer</dt><dd><b>3 to 5 hours per month</b> for named systems, with a response target of 8 to 16 business hours.</dd></div>
+          <div><dt>incident</dt><dd><b>Incident response</b> outside a retainer, on contract, with a written summary after each incident.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="work" class="sec" aria-labelledby="h-work">
+      <h2 id="h-work" class="label">5 &nbsp;SELECTED WORK</h2>
+      <div class="body">
+        <p class="intro">Marked <span class="scope">production</span> for work at Myra ERP and <span class="scope lab">lab</span> for personal projects. Client and employer identifiers are withheld.</p>
+        <ol class="cases">
+          <li class="case">
+            <p class="case-id">CASE-01 <span class="scope">production</span></p>
+            <h3>Database migration</h3>
+            <p>Planned and executed the migration of data for more than 500 clients from TiDB to PostgreSQL.</p>
+          </li>
+          <li class="case">
+            <p class="case-id">CASE-02 <span class="scope">production</span></p>
+            <h3>Platform cost reduction</h3>
+            <p>Moved production workloads from Kubernetes and a distributed database to Docker hosts to reduce running cost.</p>
+          </li>
+          <li class="case">
+            <p class="case-id">CASE-03 <span class="scope">production</span></p>
+            <h3>Database continuity</h3>
+            <p>Sole owner of PostgreSQL in production, UAT and development, including asynchronous replication between data centers.</p>
+          </li>
+          <li class="case">
+            <p class="case-id">CASE-04 <span class="scope">production</span></p>
+            <h3>VPN stability</h3>
+            <p>Resolved IPsec site-to-site tunnel failures at Phase 2 rekey and MTU/MSS fragmentation, and located a throughput cap with UDP ramp tests.</p>
+          </li>
+          <li class="case">
+            <p class="case-id">CASE-05 <span class="scope">production</span></p>
+            <h3>Edge services</h3>
+            <p>Load balancing, web application firewall and TLS termination, with timeout tuning.</p>
+          </li>
+          <li class="case">
+            <p class="case-id">CASE-06 <span class="scope">production</span></p>
+            <h3>Observability</h3>
+            <p>Built the metrics, logging and alerting stack from scratch. A system that is not monitored is not under control.</p>
+          </li>
+          <li class="case">
+            <p class="case-id">CASE-07 <span class="scope">production</span></p>
+            <h3>Hardening as code</h3>
+            <p>Applied one Ansible baseline to all Ubuntu servers, so every host has the same configuration.</p>
+          </li>
         </ol>
-        <div class="files">
-          <p class="label">FILES</p>
-          <pre><code>handover/
-├── SOP.md
-├── ARCHITECTURE.md
-├── ROLLBACK.md
-└── CHANGELOG.md</code></pre>
-        </div>
+
+        <p class="label sublabel">LAB PROJECTS</p>
+        <ul class="repos">
+          <li><a href="https://github.com/AmreetPoudel/TaskForge"><span class="repo">TaskForge</span><span class="desc">Terraform deployment of an application to ECS Fargate, then EKS, with failure and cost testing.</span><span class="go" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/AmreetPoudel/order-platform"><span class="repo">order-platform</span><span class="desc">Application on AWS with CI security scanning and commit-tagged images.</span><span class="go" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/AmreetPoudel/k8s"><span class="repo">k8s</span><span class="desc">RKE2 cluster build with node-drain and control-plane failure tests.</span><span class="go" aria-hidden="true">↗</span></a></li>
+        </ul>
       </div>
     </section>
 
     <section id="security" class="sec" aria-labelledby="h-security">
-      <h2 id="h-security" class="label">5 &nbsp;SECURITY</h2>
+      <h2 id="h-security" class="label">6 &nbsp;SECURITY</h2>
       <div class="body two">
         <div>
           <h3 class="sub">Your systems</h3>
           <ul class="checks">
-            <li>Named accounts. No shared logins.</li>
-            <li>Least privilege.</li>
-            <li>No change without rollback.</li>
-            <li>Access revoked at handover.</li>
+            <li>Read-only access first.</li>
+            <li>No change without a written rollback.</li>
+            <li>Every step recorded.</li>
+            <li>Access removed at handover, confirmed by you.</li>
           </ul>
         </div>
         <div>
           <h3 class="sub">This site</h3>
           <ul class="checks">
-            <li>No cookies. No trackers.</li>
-            <li>Zero third-party requests.</li>
-            <li>Strict CSP. HTTPS only.</li>
-            <li><a href="/.well-known/security.txt">security.txt</a> · <a href="https://github.com/AmreetPoudel/portfolio-website">source</a></li>
+            <li>No cookies, no analytics, no trackers.</li>
+            <li>Zero third-party requests. Fonts self-hosted.</li>
+            <li>Strict Content-Security-Policy. HTTPS only.</li>
+            <li>Public <a href="https://github.com/AmreetPoudel/portfolio-website">source</a> and <a href="/.well-known/security.txt">security.txt</a>.</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section id="see-also" class="sec" aria-labelledby="h-see-also">
-      <h2 id="h-see-also" class="label">6 &nbsp;SEE ALSO</h2>
+    <section id="credentials" class="sec" aria-labelledby="h-credentials">
+      <h2 id="h-credentials" class="label">7 &nbsp;CREDENTIALS</h2>
       <div class="body">
-        <ul class="repos">
-          <li><a href="https://github.com/AmreetPoudel/TaskForge"><span class="repo">taskforge(1)</span><span class="desc">AWS DevOps. ECS Fargate to EKS.</span><span class="go" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/AmreetPoudel/k8s"><span class="repo">k8s(1)</span><span class="desc">RKE2 cluster and failure labs.</span><span class="go" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/AmreetPoudel/order-platform"><span class="repo">order-platform(1)</span><span class="desc">Terraform, CI/CD, Trivy, gitleaks.</span><span class="go" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/AmreetPoudel"><span class="repo">github(1)</span><span class="desc">Everything else.</span><span class="go" aria-hidden="true">↗</span></a></li>
+        <ul class="log">
+          <li><span class="mono">RHCSA</span><p>Red Hat Certified System Administrator</p></li>
+          <li><span class="mono">RHCE</span><p>Red Hat Certified Engineer</p></li>
+          <li><span class="mono">AWS SAA</span><p>AWS Certified Solutions Architect, Associate</p></li>
+          <li><span class="mono">NEC</span><p>Registered Engineer, Nepal Engineering Council</p></li>
+          <li><span class="mono">BE</span><p>Computer Engineering, Tribhuvan University, IOE Purwanchal Campus (2018 to 2023)</p></li>
+          <li><span class="mono">2023</span><p>Myra ERP: intern from June, full-time from September</p></li>
         </ul>
       </div>
     </section>
 
-    <section id="history" class="sec" aria-labelledby="h-history">
-      <h2 id="h-history" class="label">7 &nbsp;HISTORY</h2>
+    <section id="contact" class="sec contact" aria-labelledby="h-contact">
+      <h2 id="h-contact" class="label">8 &nbsp;CONTACT</h2>
       <div class="body">
-        <ol class="log">
-          <li><time>2023–now</time><p>Network, System &amp; Database Engineer, Myra ERP</p></li>
-          <li><time>2018–2023</time><p>BE Computer Engineering, TU IOE Purwanchal Campus</p></li>
-        </ol>
-        <p class="certs"><span>RHCSA</span><span>RHCE</span><span>AWS SAA</span><span>Nepal Engineering Council</span></p>
-      </div>
-    </section>
-
-    <section id="author" class="sec contact" aria-labelledby="h-author">
-      <h2 id="h-author" class="label">8 &nbsp;CONTACT</h2>
-      <div class="body">
-        <p class="display-sm">Bring me the problem.</p>
+        <p class="display-sm">Tell me what runs, what is failing, and what you need delivered.</p>
         <p class="mail"><a href="mailto:aamreet12345@gmail.com?subject=Infrastructure%20work">aamreet12345@gmail.com</a></p>
+        <p class="intro">I will send questions before I quote anything. Typical response time: 1 to 2 business days.</p>
         <ul class="links">
           <li><a href="https://www.linkedin.com/in/amreetpoudel">LinkedIn</a></li>
           <li><a href="https://github.com/AmreetPoudel">GitHub</a></li>
           <li><a href="/.well-known/security.txt">security.txt</a></li>
         </ul>
+        <p class="intro">Security issues: report them to the address in security.txt.</p>
       </div>
     </section>
   </main>

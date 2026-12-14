@@ -257,3 +257,19 @@ pre { margin: .7rem 0 0; overflow-x: auto; font-size: clamp(.8rem, 1.6vw, 1rem);
   .toc, .hint, .keys, .skip { display: none !important; }
   :root { --bg: #fff; --fg: #000; --muted: #444; --line: #bbb; --accent: #000; }
 }
+
+/* v3: lede subline, scope tags, handover table */
+.lede-sub { max-width: 52ch; margin: 1.2rem 0 0 auto; color: var(--muted); font-size: clamp(1rem, 1.6vw, 1.15rem); }
+.scope { font-family: var(--mono); font-size: .72rem; font-weight: 500; border: 1px solid var(--line); padding: .1em .45em; margin-left: .4em; color: var(--muted); white-space: nowrap; vertical-align: .1em; }
+.scope.lab { border-style: dashed; }
+.case-id .scope { margin-left: .6em; }
+.opts dd b { font-weight: 650; }
+.pkg { width: 100%; border-collapse: collapse; font-size: .97rem; }
+.pkg th { text-align: left; font-family: var(--mono); font-size: .8rem; color: var(--muted); font-weight: 500; padding: 0 1rem .6rem 0; }
+.pkg td { padding: .8rem 1rem .8rem 0; border-top: 1px solid var(--line); vertical-align: top; }
+.pkg td:first-child { font-family: var(--mono); font-weight: 700; white-space: nowrap; }
+.note { margin: 1.5rem 0 0; color: var(--muted); max-width: 60ch; }
+.sublabel { margin: 3rem 0 1rem; }
+.log li > .mono { font-size: .9rem; font-weight: 700; }
+.contact .display-sm { max-width: 20ch; font-size: clamp(1.8rem, 4.6vw, 3.6rem); }
+@media (max-width: 860px) { .lede-sub { margin-left: 0; } .pkg td:first-child { white-space: normal; word-break: break-all; } }

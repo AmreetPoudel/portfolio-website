@@ -6,7 +6,7 @@ Personal site of Amrit Poudel. Static HTML and CSS, one small script, served by 
 
 | Path | What it is |
 |---|---|
-| `index.html` | The page. Laid out like a man page: NAME, SYNOPSIS, OPTIONS, CASE FILES, METHOD, SECURITY, SEE ALSO, HISTORY, CONTACT. |
+| `index.html` | The page. Laid out like a man page: NAME, SYNOPSIS, SERVICES, METHOD, HANDOVER, SUPPORT, SELECTED WORK, SECURITY, CREDENTIALS, CONTACT. |
 | `css/site.css` | All styling. Dark by default, light via `prefers-color-scheme`, print styles. |
 | `js/site.js` | Progressive enhancement only: local clock, section highlight, keyboard keys (`1`–`8`, `j`/`k`, `g`, `?`). The page works without it. |
 | `fonts/` | Archivo and JetBrains Mono, self-hosted, SIL OFL 1.1 (licences included). |
