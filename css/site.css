@@ -179,8 +179,8 @@ h3.sub { margin: 56px 0 16px; font-size: 1.25rem; }
 .contact { background: var(--term-bg); color: #e8ece9; }
 .contact .num { color: #8fd6cd; }
 .contact h2 { color: #fff; max-width: 22ch; font-size: clamp(1.9rem, 4vw, 3rem); }
-.contact-big { margin: 32px 0 12px; font-family: var(--head); font-size: clamp(1.4rem, 3.6vw, 2.3rem); font-weight: 700; }
-.contact-big a { color: #8fd6cd; text-decoration: none; word-break: break-all; border-bottom: 2px solid color-mix(in srgb, #8fd6cd 40%, transparent); }
+.contact-big { margin: 24px 0 10px; font-family: var(--head); font-size: 1.05rem; font-weight: 600; }
+.contact-big a { color: #8fd6cd; text-decoration: none; word-break: break-all; border-bottom: 1px solid color-mix(in srgb, #8fd6cd 40%, transparent); }
 .contact-big a:hover { border-bottom-color: #8fd6cd; }
 .contact-note { color: #a0aba6; margin: 0 0 28px; max-width: 60ch; }
 .links { display: flex; gap: 12px; flex-wrap: wrap; }
