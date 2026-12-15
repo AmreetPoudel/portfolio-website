@@ -8,7 +8,7 @@ Personal site of Amrit Poudel. Static HTML and CSS, no JavaScript, served by Git
 |---|---|
 | `index.html` | The page: hero, services, method, handover, support, selected work, credentials, contact. |
 | `css/site.css` | All styling. Light and dark via `prefers-color-scheme`, responsive at 980px and 720px, print styles. |
-| `fonts/` | Archivo and JetBrains Mono, self-hosted, SIL OFL 1.1 (licences included). |
+| `fonts/` | Instrument Sans and JetBrains Mono, self-hosted, SIL OFL 1.1 (licences included). |
 | `.well-known/security.txt` | RFC 9116 security contact. |
 | `404.html` | Served by GitHub Pages for missing paths. |
 | `CNAME` | Custom domain for GitHub Pages. Do not delete. |
@@ -63,4 +63,4 @@ git push origin main
 
 - `security.txt` has an `Expires` date of 2027-12-14. Renew it before then.
 - Facts on the page must stay true. Update HISTORY, certifications and case files when they change; add nothing that cannot be backed up.
-- Fonts came from the Fontsource npm packages `@fontsource-variable/archivo` and `@fontsource-variable/jetbrains-mono` 5.3.1 (latin subset).
+- Fonts came from the Fontsource npm packages `@fontsource-variable/instrument-sans` (standard axes: weight and width) and `@fontsource-variable/jetbrains-mono`, 5.3.1, latin subset.
